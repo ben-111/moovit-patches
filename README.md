@@ -6,8 +6,9 @@ version is **5.192.0.1773** (`com.tranzmate`).
 ## Use with Morphe Manager
 
 In **Patch sources → + → Remote**, enter `https://github.com/ben-111/moovit-patches`
-or use the button below. Enable Expert mode to choose the patches you want.
-The **Change package name** patch defaults to `com.tranzmate.morphe`.
+or use the button below. The default selection installs Moovit under
+`com.tranzmate.morphe` for a side-by-side install. Use Expert mode to customize
+the selection or enable **Use Moovit location search** instead of Google search.
 
 <a href="https://morphe.software/add-source?github=ben-111/moovit-patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="40">

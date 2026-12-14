@@ -8,7 +8,7 @@ import local.moovit.MOOVIT_COMPATIBILITY
 val unlockAdFreePatch = patch(
     name = "Unlock ad-free",
     description = "Forces Moovit's ad-free subscription package state to active.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

@@ -28,7 +28,7 @@ internal val updateProvidersOption = booleanOption(
 val changePackageNamePatch = patch(
     name = "Change package name",
     description = "Changes Moovit's package name for a side-by-side installation.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

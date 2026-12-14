@@ -8,7 +8,7 @@ import local.moovit.MOOVIT_COMPATIBILITY
 val useNutiteqMapsPatch = patch(
     name = "Use Nutiteq maps",
     description = "Forces Moovit to use Nutiteq maps instead of Google Maps.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

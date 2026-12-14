@@ -13,7 +13,7 @@ import org.w3c.dom.Element
 val changeMoovitDisplayNamePatch = patch(
     name = "Change Moovit display name",
     description = "Changes the display name of the patched Moovit app.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

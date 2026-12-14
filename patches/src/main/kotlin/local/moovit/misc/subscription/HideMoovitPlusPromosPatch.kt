@@ -34,7 +34,7 @@ private val hideMoovitPlusPromosResourcePatch = patch {
 val hideMoovitPlusPromosPatch = patch(
     name = "Hide Moovit+ promos",
     description = "Hides Moovit+ promotional banners, drawer entries, home tab, and automatic onboarding prompts.",
-    default = false,
+    default = true,
 ) {
     dependsOn(hideMoovitPlusPromosResourcePatch)
 

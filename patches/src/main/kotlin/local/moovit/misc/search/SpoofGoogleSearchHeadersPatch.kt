@@ -10,7 +10,7 @@ import local.moovit.MOOVIT_PACKAGE_NAME
 val spoofGoogleSearchHeadersPatch = patch(
     name = "Spoof Google search headers",
     description = "Spoofs Moovit's original package and certificate headers for Google location search requests.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

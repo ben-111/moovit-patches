@@ -15,7 +15,7 @@ import local.moovit.MOOVIT_PACKAGE_NAME
 val spoofStoreApplicationIdPatch = patch(
     name = "Spoof Moovit store application ID",
     description = "Spoofs the storeApplicationId sent in create-user requests.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 
