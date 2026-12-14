@@ -10,17 +10,16 @@ plugins {
     alias(libs.plugins.animalsniffer)
 }
 
-group = "app.template"
+group = "local.moovit"
 
 patches {
-    // TODO: Update this section with your project details.
     about {
-        name = "UserXYZ Patches"
-        description = "Patches for apps I like"
-        source = "git@github.com:UserXYZ/morphe-patches.git"
-        author = "Awesome dev"
+        name = "Moovit Patches"
+        description = "Community patches for Moovit, compatible with Morphe."
+        source = "https://github.com/ben-111/moovit-patches"
+        author = "Moovit patch contributors"
         contact = "na"
-        website = "na"
+        website = "https://github.com/ben-111/moovit-patches"
         license = "GPLv3"
     }
 }
