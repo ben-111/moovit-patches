@@ -14,6 +14,11 @@ The **Change package name** patch defaults to `com.tranzmate.morphe`.
 </a>
 
 <!-- PATCHES_START -->
+> **[v1.0.0-dev.1](https://github.com/ben-111/moovit-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**11 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | [**Moovit**](PATCHES.md#moovit-comtranzmate) | 11 | `5.192.0.1773` | [`com.tranzmate`](https://play.google.com/store/apps/details?id=com.tranzmate) |
 <!-- PATCHES_END -->
 
 ## Build locally
