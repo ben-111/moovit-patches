@@ -8,7 +8,7 @@ import local.moovit.MOOVIT_COMPATIBILITY
 val unlockLiveLocationPatch = patch(
     name = "Unlock live location",
     description = "Forces Moovit's live location subscription package state to active.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 

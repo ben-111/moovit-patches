@@ -78,7 +78,7 @@ private val legacyTripPlannerSearchCallbackPatch = patch {
 val useLegacyTripPlannerPatch = patch(
     name = "Use legacy trip planner",
     description = "Routes Moovit's new trip planner activity to the legacy Fragment-based trip planner.",
-    default = false,
+    default = true,
 ) {
     dependsOn(legacyTripPlannerSearchCallbackPatch)
 

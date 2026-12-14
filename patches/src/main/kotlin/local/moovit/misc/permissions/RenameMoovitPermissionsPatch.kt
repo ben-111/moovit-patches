@@ -12,7 +12,7 @@ import org.w3c.dom.Element
 val renameMoovitPermissionsPatch = patch(
     name = "Rename Moovit permissions",
     description = "Renames Moovit's package-scoped permissions when the package name is changed.",
-    default = false,
+    default = true,
 ) {
     compatibleWith(MOOVIT_COMPATIBILITY)
 
